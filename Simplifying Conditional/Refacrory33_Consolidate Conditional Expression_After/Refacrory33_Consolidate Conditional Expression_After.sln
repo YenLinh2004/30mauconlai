@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPM225490_NguyenThiHuynhTran_Real33_Consolidate Conditional Expression", "DPM225490_NguyenThiHuynhTran_Real33_Consolidate Conditional Expression.csproj", "{1D090BF9-FD15-4CD5-A657-D67FF135ED1A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DPM225490_NguyenThiHuynhTran_Refactory33_Consolidate Conditional Expression", "..\DPM225490_NguyenThiHuynhTran_Refactory33_Consolidate Conditional Expression\DPM225490_NguyenThiHuynhTran_Refactory33_Consolidate Conditional Expression.csproj", "{7DA6B09B-D8D8-487E-84CB-050445E41FFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D090BF9-FD15-4CD5-A657-D67FF135ED1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D090BF9-FD15-4CD5-A657-D67FF135ED1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D090BF9-FD15-4CD5-A657-D67FF135ED1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D090BF9-FD15-4CD5-A657-D67FF135ED1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DA6B09B-D8D8-487E-84CB-050445E41FFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DA6B09B-D8D8-487E-84CB-050445E41FFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DA6B09B-D8D8-487E-84CB-050445E41FFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DA6B09B-D8D8-487E-84CB-050445E41FFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8027143B-BFF4-4976-98F9-14E63D781B84}
+	EndGlobalSection
+EndGlobal

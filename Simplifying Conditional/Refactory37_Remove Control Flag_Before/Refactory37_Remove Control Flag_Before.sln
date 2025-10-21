@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Refactory37_Remove Control Flag_Before", "Refactory37_Remove Control Flag_Before.csproj", "{81BDFF76-D581-40E1-8DF5-D6870C410649}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Refactory37_Remove Control Flag_After", "..\Refactory37_Remove Control Flag_After\Refactory37_Remove Control Flag_After.csproj", "{9B26A77D-9607-4B75-8B1B-020235EF2CD6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81BDFF76-D581-40E1-8DF5-D6870C410649}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81BDFF76-D581-40E1-8DF5-D6870C410649}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81BDFF76-D581-40E1-8DF5-D6870C410649}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81BDFF76-D581-40E1-8DF5-D6870C410649}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B26A77D-9607-4B75-8B1B-020235EF2CD6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B26A77D-9607-4B75-8B1B-020235EF2CD6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B26A77D-9607-4B75-8B1B-020235EF2CD6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B26A77D-9607-4B75-8B1B-020235EF2CD6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87293033-3497-4BFA-9B06-D1C7A745F73A}
+	EndGlobalSection
+EndGlobal
